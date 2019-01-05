@@ -1,1 +1,1 @@
-Welcome to the gaykingdom wiki!
+![](https://github.com/ThisIsAcoso/gaykingdom/blob/master/wiki-logo.png)
