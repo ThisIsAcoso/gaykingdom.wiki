@@ -1,5 +1,8 @@
 # Basiques
-
+* Bienvenue!
+* Qu'est-ce que GayKingdom?
+* A quoi sert ce wiki?
+* Sommaire
 ***
 # Harcèlement 
 * Qu'est-ce que c'est?
@@ -15,3 +18,7 @@
 * EP5: épanouissement
 ***
 # Le discord
+* La création
+* Changement de nom
+* Mise en place de la V2
+* Invitation
