@@ -13,7 +13,7 @@
 # Homosexualité
 * EP 1: découverte
 * EP 2: acceptation
-* EP 3: -pause-
+* EP 3: stabilisation
 * EP 4: coming out
 * EP5: épanouissement
 ***
